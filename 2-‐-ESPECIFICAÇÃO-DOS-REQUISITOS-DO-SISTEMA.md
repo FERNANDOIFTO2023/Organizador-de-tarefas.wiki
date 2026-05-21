@@ -52,3 +52,5 @@
 
 
 # 2.1 - Histórias de Usuários e Cenários de Comportamento
+
+| `HU1` | `Descrição` |
