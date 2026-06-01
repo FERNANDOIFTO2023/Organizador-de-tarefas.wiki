@@ -16,7 +16,7 @@
 |  `Criar uma conta de usuário` | Permitir que novos usuários se cadastrem no sistema fornecendo dados básicos (como nome, e-mail e senha) |
 |  `Desativar uma conta de usuário` |  Possibilitar que o usuário (ou um administrador) suspenda temporariamente o acesso à conta |
 |  `Realizar login` |  Permitir que o usuário acesse sua conta no sistema informando suas credenciais de acesso (como e-mail e senha) previamente cadastradas |
-|  `Realizar Logou` | Encerrar a sessão ativa do usuário com segurança, impedindo acessos não autorizados após a saída |
+|  `Realizar Logout` | Encerrar a sessão ativa do usuário com segurança, impedindo acessos não autorizados após a saída |
 |  `Redefinir senha da conta` |  Oferecer a opção de recuperar o acesso à conta enviando um link ou código de redefinição para o e-mail cadastrado caso o usuário esqueça a senha |
 |  `Adicionar verificação de duas etapas` |  Permitir que o usuário ative uma camada extra de segurança (2FA), exigindo um código temporário (via e-mail ou app de autenticação) além da senha padrão |
 |  `Criar um quadro` |  Permitir a criação de um novo espaço de trabalho temático (ex: "Projetos", "Estudos") para organizar as listas e cartões |
